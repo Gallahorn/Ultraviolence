@@ -26,6 +26,7 @@ Wabbajack Cyberpunk 2077 modlist that is focused on gameplay and roleplay.
 - [Modlist Support](#modlist-support)
   - [What we do not support](#what-we-do-not-support)
     - [Linux](#linux)
+    - [External SSDs and HDDs](#external-ssds-and-hdds)
     - [Controller](#controller)
     - [Male V](#male-v)
     - [Modifications](#modifications)
@@ -73,6 +74,13 @@ So we can't help you with a modlinst install on Linux.
 >
 > Feel free to check out the #uv-modify channel on Discord, search in there and ask around.  
 > As Linux becomes more relevant for gaming, chances are someone already did it.
+
+
+### External SSDs and HDDs
+They are just too slow for the list to work, and if it has worked before or has worked for other lists great, but you're not gonna do yourself or us a favor by using one.  
+Not even if they are very fast Thunderbolt 16, 480Tbps. Sorry.
+
+You will get random performance drops and almost impossible to figure our crashes, therefore we can't support it.
 
 
 ### Controller

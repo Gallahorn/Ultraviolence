@@ -29,8 +29,7 @@ These steps will guide you through selecting the correct mods for your PC setup 
     - [3.4.2 Body Textures](#342-body-textures)
     - [3.4.3 Eye Colour Replacers](#343-eye-colour-replacers)
     - [3.4.4 Eyes 3D Replacers](#344-eyes-3d-replacers)
-    - [3.4.5 Buyable Lipstick](#345-buyable-lipstick)
-    - [3.4.6 Nails](#346-nails)
+    - [3.4.5 Nails](#345-nails)
     - [3.4.7 Muscle / Sweat options](#347-muscle--sweat-options)
   - [3.5 BODY REPLACERS Separator](#35-body-replacers-separator)
     - [3.5.1 Overlays and Tattoos](#351-overlays-and-tattoos)
@@ -95,19 +94,14 @@ Only one of the options should be enabled at any given time.
 ![image](img/postinstall/mo2_eyes_3.png)  
 
 
-### 3.4.5 Buyable Lipstick
-- Select whatever mod corresponds to the [EKT](#323-ekt-character-creator) choice you made above.  
-Only one of the options should be enabled at any given time.  
-![IMAGE](/img/postinstall/mo2_lipstick.png)
-
-
-### 3.4.6 Nails
+### 3.4.5 Nails
 - Choose one option for the nails.  
 Only one of the options should be enabled at any given time.  
 ![image](img/postinstall/mo2_nails.png)
 
 > [!NOTE]
-> Despite the name of the mod, and even if you select the "short" version here, you have to use the "Long" nail option in the ingame character creator, as that's the option that is replaced.
+> Make sure that you select the same option in MO2 and in the ingame character creator, or you will have bugged nails.  
+> So if you picked short here in MO2, you need to pick short ingame as well.
 
 ### 3.4.7 Muscle / Sweat options
 - Choose one option for your desired body.  
